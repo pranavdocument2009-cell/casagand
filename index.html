@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casagrand Moondance | Cinematic Living</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Experience architectural luxury and premium storytelling at Casagrand Moondance. Take an immersive scroll-driven cinematic walkthrough of your future home.">
+  <meta name="keywords" content="Casagrand Moondance, Luxury Apartments, Scroll-driven Landing Page, Premium Real Estate">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <!-- Loader Screen -->
+  <div id="loader">
+    <div class="loader-content">
+      <h1 class="loader-title">CASAGRAND</h1>
+      <h2 class="loader-subtitle">MOONDANCE</h2>
+      <div class="loader-bar-container">
+        <div id="loader-bar"></div>
+      </div>
+      <p id="loader-text">Initializing experience... 0%</p>
+    </div>
+  </div>
+
+  <!-- Main Canvas for frames -->
+  <canvas id="cinema-canvas"></canvas>
+
+  <!-- Interactive Scroll Content -->
+  <main id="scroll-container">
+    <!-- Overlay Header -->
+    <header class="main-header">
+      <div class="header-logo">
+        <span class="logo-main">CASAGRAND</span>
+        <span class="logo-sub">MOONDANCE</span>
+      </div>
+      <nav class="main-nav">
+        <a href="#sec-entrance" class="nav-link active" data-section="0">Entrance</a>
+        <a href="#sec-living" class="nav-link" data-section="1">Living</a>
+        <a href="#sec-dining" class="nav-link" data-section="2">Dining</a>
+        <a href="#sec-kitchen" class="nav-link" data-section="3">Kitchen</a>
+        <a href="#sec-bedroom" class="nav-link" data-section="5">Bedroom</a>
+        <a href="#sec-bathroom" class="nav-link" data-section="6">Bathroom</a>
+        <a href="#sec-balcony" class="nav-link" data-section="7">Balcony</a>
+      </nav>
+      <div class="header-cta">
+        <button class="btn-primary btn-cta">Schedule Tour</button>
+      </div>
+    </header>
+
+    <!-- Navigation dots for scroll indicators -->
+    <div class="scroll-dots">
+      <div class="dot active" data-slide="0" title="Entrance"></div>
+      <div class="dot" data-slide="1" title="Living Suite"></div>
+      <div class="dot" data-slide="2" title="Dining Suite"></div>
+      <div class="dot" data-slide="3" title="Culinary Studio"></div>
+      <div class="dot" data-slide="4" title="Utility Area"></div>
+      <div class="dot" data-slide="5" title="Master Sanctuary"></div>
+      <div class="dot" data-slide="6" title="Spa Bath"></div>
+      <div class="dot" data-slide="7" title="Balcony Deck"></div>
+      <div class="dot" data-slide="8" title="The Legacy"></div>
+    </div>
+
+    <!-- Scroll Spacer sections -->
+    <section class="scroll-section" id="sec-entrance"></section>
+    <section class="scroll-section" id="sec-living"></section>
+    <section class="scroll-section" id="sec-dining"></section>
+    <section class="scroll-section" id="sec-kitchen"></section>
+    <section class="scroll-section" id="sec-utility"></section>
+    <section class="scroll-section" id="sec-bedroom"></section>
+    <section class="scroll-section" id="sec-bathroom"></section>
+    <section class="scroll-section" id="sec-balcony"></section>
+    <section class="scroll-section" id="sec-outro"></section>
+
+    <!-- Floating text container that will be animated by JavaScript based on frame index -->
+    <div id="narrative-overlay">
+      <div class="narrative-slide active" id="slide-entrance">
+        <h2 class="slide-subtitle">Welcome to Distinction</h2>
+        <h1 class="slide-title">CASAGRAND MOONDANCE</h1>
+        <p class="slide-description">Where architectural brilliance meets the quiet luxury of absolute privacy. Scroll down to enter your sanctuary.</p>
+        <div class="scroll-indicator">
+          <span class="mouse-icon"><span class="mouse-wheel"></span></span>
+          <span class="indicator-text">Scroll to Begin Tour</span>
+        </div>
+      </div>
+
+      <div class="narrative-slide" id="slide-living">
+        <h2 class="slide-subtitle">The Social Hub</h2>
+        <h1 class="slide-title">THE LIVING SUITE</h1>
+        <p class="slide-description">A masterfully designed living space curated for grand scale entertaining and unmatched daily comfort. Floor-to-ceiling vistas blend the outdoors with high-end craftsmanship.</p>
+      </div>
+
+      <div class="narrative-slide" id="slide-dining">
+        <h2 class="slide-subtitle">Curated Gatherings</h2>
+        <h1 class="slide-title">EXQUISITE DINING</h1>
+        <p class="slide-description">Savor every moment under the ambient light of modern designer chandeliers. A luxurious backdrop designed to frame every family dinner and celebratory feast.</p>
+      </div>
+
+      <div class="narrative-slide" id="slide-kitchen">
+        <h2 class="slide-subtitle">The Culinary Studio</h2>
+        <h1 class="slide-title">MODERN KITCHEN</h1>
+        <p class="slide-description">A culinary sanctuary built to inspire. State-of-the-art layout with elegant stone surfaces, premium integrated appliances, and bespoke modular cabinetry.</p>
+      </div>
+
+      <div class="narrative-slide" id="slide-utility">
+        <h2 class="slide-subtitle">Intelligent Utility</h2>
+        <h1 class="slide-title">UTILITY & HARMONY</h1>
+        <p class="slide-description">Seamlessly integrated laundry and housekeeping zones, maximizing space and utility while maintaining an elegant, uncluttered lifestyle.</p>
+      </div>
+
+      <div class="narrative-slide" id="slide-bedroom">
+        <h2 class="slide-subtitle">Serene Retreat</h2>
+        <h1 class="slide-title">MASTER SANCTUARY</h1>
+        <p class="slide-description">Escape to your private oasis. Soft ambient tones, luxurious textures, and sliding glass doors that open to let the outside breeze drift inside.</p>
+      </div>
+
+      <div class="narrative-slide" id="slide-bathroom">
+        <h2 class="slide-subtitle">Wellness Rituals</h2>
+        <h1 class="slide-title">THE SPA BATH</h1>
+        <p class="slide-description">Indulge in a spa-like routine daily. Beautifully detailed marble-clad surfaces, sleek minimalist fittings, and custom backlit vanity mirrors.</p>
+      </div>
+
+      <div class="narrative-slide" id="slide-balcony">
+        <h2 class="slide-subtitle">Private Vistas</h2>
+        <h1 class="slide-title">OUTDOOR DECK</h1>
+        <p class="slide-description">Step outside onto your personal balcony. Breathe in the open air, watch the sunrise, and enjoy peaceful moments above the bustle of the city.</p>
+      </div>
+
+      <div class="narrative-slide" id="slide-outro">
+        <div class="outro-card">
+          <h2 class="outro-title">CASAGRAND MOONDANCE</h2>
+          <p class="outro-subtitle">Your Architectural Legacy Awaits</p>
+          <div class="outro-buttons">
+            <button class="btn-primary" id="btn-outro-tour">Schedule Private Tour</button>
+            <button class="btn-secondary" id="btn-outro-brochure">Download Brochure</button>
+          </div>
+          <p class="outro-footer">Exclusively crafted by Casagrand. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
